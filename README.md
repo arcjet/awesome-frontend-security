@@ -41,6 +41,7 @@ All contributions are welcome, please carefully review the [contributing guideli
 - [GitHub Code Scanning](https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning) - Static analysis, free for open source.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Scans git repositories for secrets.
 - [GitGuardian](https://gitguardian.com/) - Secret scanning.
+- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) - Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops.
 - [Semgrep](https://semgrep.dev/) - Static analysis tool for finding bugs and enforcing code standards.
 - [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Code quality scanning.
 - [Trufflehog](https://github.com/trufflesecurity/trufflehog) - Searches for secrets and other sensitive information.
