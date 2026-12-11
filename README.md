@@ -58,6 +58,7 @@ All contributions are welcome, please carefully review the [contributing guideli
 - [shcheck](https://github.com/santoru/shcheck) - A CLI for checking website security headers.
 - [OWASP Web App Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) - Guide for testing the security of web applications and web services.
 - [Zap](https://www.zaproxy.org/) - App vulnerability scanning.
+- [CoreSec.io](https://coresec.io) - Passive website and API security scanner: TLS, security headers, DNS and email auth, open ports, exposed source maps and leaked client keys, with the exact fix for each finding. Free guest scan, no sign-up or install.
 
 ## Courses
 
